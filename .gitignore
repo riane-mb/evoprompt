@@ -1,0 +1,16 @@
+# Environnement virtuel
+env/
+venv/
+
+# Clés API et secrets
+.env
+config.py
+
+# Données et modèles
+data/
+*.csv
+*.json
+
+# Fichiers caches Python
+__pycache__/
+*.pyc
