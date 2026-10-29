@@ -1,0 +1,19 @@
+Running baseline on 15 samples...
+
+Vrai: credit_card | Prédit: credit_card | Score: 1.0
+Vrai: credit_card | Prédit: credit_card | Score: 1.0
+Vrai: retail_banking | Prédit: retail_banking | Score: 1.0
+Vrai: credit_reporting | Prédit: mortgages_and_loans | Score: 0.0
+Vrai: credit_reporting | Prédit: mortgages_and_loans | Score: 0.0
+Vrai: credit_reporting | Prédit: mortgages_and_loans | Score: 0.0
+Vrai: credit_reporting | Prédit: credit_reporting | Score: 1.0
+Vrai: credit_reporting | Prédit: credit_reporting | Score: 1.0
+Vrai: credit_reporting | Prédit: credit_reporting | Score: 1.0
+Vrai: credit_reporting | Prédit: credit_reporting | Score: 1.0
+Vrai: mortgages_and_loans | Prédit: mortgages_and_loans | Score: 1.0
+Vrai: credit_card | Prédit: credit_card | Score: 1.0
+Vrai: credit_card | Prédit: credit_reporting | Score: 0.0
+Vrai: credit_reporting | Prédit: debt_collection | Score: 0.0
+Vrai: debt_collection | Prédit: debt_collection | Score: 1.0
+
+Baseline Accuracy: 66.66666666666666%

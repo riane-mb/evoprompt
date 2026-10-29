@@ -1,0 +1,47 @@
+_wandb:
+    value:
+        cli_version: 0.31.0
+        e:
+            01a18763-7b87-7369-a0b2-60d594239295:
+                codePath: src\baseline.py
+                codePathLocal: src\baseline.py
+                cpu:
+                    model: 12th Gen Intel(R) Core(TM) i3-1215U
+                cpu_count: 6
+                cpu_count_logical: 8
+                disk:
+                    /:
+                        total: "320732467200"
+                        used: "214645686272"
+                email: rianembodji@gmail.com
+                executable: C:\KNU\evoprompt\env\Scripts\python.exe
+                git:
+                    commit: a40a753eb7d8d5b215d6e3ac8249f6bd878b7c81
+                    remote: https://github.com/riane-mb/evoprompt.git
+                host: ASUS-Riane
+                memory:
+                    total: "8260390912"
+                os: Windows-11-10.0.26300-SP0
+                program: C:\KNU\evoprompt\src\baseline.py
+                python: CPython 3.13.9
+                root: C:\KNU\evoprompt
+                startedAt: "2026-10-29T11:20:06.271668Z"
+                writerId: 01a18763-7b87-7369-a0b2-60d594239295
+        m: []
+        python_version: 3.13.9
+        t:
+            "1":
+                - 100
+                - 105
+            "2":
+                - 100
+                - 105
+            "3":
+                - 2
+                - 13
+            "4": 3.13.9
+            "5": 0.31.0
+            "8":
+                - 3
+            "12": 0.31.0
+            "13": windows-amd64
