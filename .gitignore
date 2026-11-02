@@ -14,3 +14,5 @@ data/
 # Fichiers caches Python
 __pycache__/
 *.pyc
+
+wandb/

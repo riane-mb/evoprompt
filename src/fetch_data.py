@@ -2,22 +2,30 @@ import kagglehub
 import shutil
 import os
 
-def download_data():
-    print("Downloading financial complaints dataset via kagglehub...")
+import os
+import boto3
+import pandas as pd
+from io import BytesIO
+
+def load_data():
+    print("☁️ Connexion to AWS S3...")
     
-    # Ton snippet Kaggle
-    path = kagglehub.dataset_download("shashwatwork/consume-complaints-dataset-fo-nlp")
-    print(f"Downloaded to cache: {path}")
     
-    # Kaggle cache le fichier, on va le copier dans notre projet
-    os.makedirs("data", exist_ok=True)
+    s3 = boto3.client(
+        's3',
+        aws_access_key_id=os.getenv('AWS_ACCESS_KEY_ID'),
+        aws_secret_access_key=os.getenv('AWS_SECRET_ACCESS_KEY')
+    )
     
-    # Le fichier s'appelle complaints_processed.csv dans ce dataset
-    source_file = os.path.join(path, "complaints_processed.csv")
-    destination = "data/finance_complaints.csv"
+  
+    bucket_name = 'evo-prompt-data-riane' 
+    file_key = 'finance_complaints.csv'
     
-    shutil.copy(source_file, destination)
-    print(f"Success! Dataset successfully moved to: {destination}")
+    response = s3.get_object(Bucket=bucket_name, Key=file_key)
+    
+    
+    df = pd.read_csv(response['Body'])
+    return df
 
 if __name__ == "__main__":
-    download_data()
+    load_data()
